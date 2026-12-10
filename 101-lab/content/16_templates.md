@@ -121,4 +121,6 @@ Now that we've deleted all of the objects we created in the [-dev] namespace, le
 
 `oc -n [-dev] process -f template.yaml | oc -n [-dev] create -f - `
 
-After some time, once your mongodb restarts and rocketchat application is back up and running, you should see your application is recreated and functioning. 
+After some time, once your mongodb restarts and rocketchat application are recreated but crashing. To fix the crashing, repeat the steps to [Create the MongoDB user for Rocketchat](https://github.com/bcgov/devops-platform-workshops/blob/master/101-lab/content/03_deployment.md#create-mongodb-user-for-rocketchat) since this was lost when we recreated everything.  
+
+After this you should see your application is recreated and functioning. 
