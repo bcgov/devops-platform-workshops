@@ -24,10 +24,10 @@ This command may take a minute to run. You should see output similar to the foll
 
 ```text
 ...output omitted...
-    imagestream.image.openshift.io "logging-app-jmacdonald" created
-    buildconfig.build.openshift.io "logging-app-jmacdonald" created
-    deployment.apps "logging-app-jmacdonald" created
-    service "logging-app-jmacdonald" created
+    imagestream.image.openshift.io "ubi" created
+    imagestream.image.openshift.io "logging-app" created
+    buildconfig.build.openshift.io "logging-app" created
+    deployment.apps "logging-app" created
 --> Success
 ...output omitted...
 ```
