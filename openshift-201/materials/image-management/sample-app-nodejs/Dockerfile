@@ -1,5 +1,5 @@
 # Use the official Node.js image from the Docker Hub
-FROM node:16-slim
+FROM node:24-slim
 
 # Set the working directory inside the container
 WORKDIR /app
